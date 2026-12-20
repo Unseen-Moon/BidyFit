@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BodyFit</string>
+    <string name="tagline">Train smart with real-time form coaching, guided timers, and adaptive bodyweight plans.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="nav_train">Train</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_progress">Progress</string>
+    <string name="cd_app_hero">Athletic studio plank training scene</string>
+    <string name="cd_home_banner">Dynamic training energy banner</string>
+    <string name="cd_coach_avatar">BodyFit emblem</string>
+    <string name="cd_workout_studio">Minimalist bodyweight workout mat corner</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_play_pause">Pause or resume workout</string>
+    <string name="cd_previous_move">Previous exercise</string>
+    <string name="cd_next_move">Next exercise</string>
+    <string name="cd_sound_toggle">Toggle haptic cues</string>
+    <string name="cd_theme_toggle">Toggle dark or light appearance</string>
+</resources>

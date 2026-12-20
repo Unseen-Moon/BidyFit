@@ -1,0 +1,6 @@
+{
+  "name": "BodyFit",
+  "description": "Personal bodyweight workout app with guided sessions, progress tracking, and an adaptive fitness coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
